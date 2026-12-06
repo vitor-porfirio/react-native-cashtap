@@ -1,0 +1,11 @@
+n,sessao,cartao,captura,desfecho,categoria,bandeira,tentativas,t_deteccao,t_ciclo,t_total,t_ppse,t_aid,t_gpo,t_read
+11,2,mastercard,ct_mwusp2mi_16_f720,sucesso,,mastercard,1,4336.2,231.2,4586.9,18.8,16,25.5,111.2
+12,2,mastercard,ct_mwusp800_17_bb92,sucesso,,mastercard,1,978.4,263.5,1260.5,20.6,18,25.3,134.4
+13,2,mastercard,ct_mwuspalu_18_4dbc,sucesso,,mastercard,1,731,226.4,975.4,19.9,16.1,18,114.2
+14,2,mastercard,ct_mwuspcym_19_2ce0,sucesso,,mastercard,1,751.6,244.4,1010,18.1,15.8,23.2,123
+15,2,mastercard,ct_mwuspfbr_20_48d3,sucesso,,mastercard,1,2060.3,225.3,2297.6,16.7,16.7,20.1,111.5
+16,2,mastercard,ct_mwuspio6_21_1811,falha,READ_FAILED_MAX_RETRIES,,3,,,5422.5,,,,
+17,2,mastercard,ct_mwuspped_22_e660,sucesso,,mastercard,1,1995.7,224.8,2234.7,18.5,14.5,19.2,107.1
+18,2,mastercard,ct_mwuspt7c_23_8821,sucesso,,mastercard,1,1995.9,364.6,2374.4,33.8,25.4,65.4,180.3
+19,2,mastercard,ct_mwuspwpm_24_9dcb,sucesso,,mastercard,1,986.9,227.7,1228.6,17.6,15.1,18.1,123.8
+20,2,mastercard,ct_mwuspzdt_25_b02e,sucesso,,mastercard,1,1192.4,249.3,1456.4,20.3,18.7,27.9,123.8

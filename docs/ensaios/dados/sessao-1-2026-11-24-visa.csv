@@ -1,0 +1,11 @@
+n,sessao,cartao,captura,desfecho,categoria,bandeira,tentativas,t_deteccao,t_ciclo,t_total,t_ppse,t_aid,t_gpo,t_read
+1,1,visa,ct_mwusmnep_6_7f0f,sucesso,,visa,1,4167.6,231.7,4415.1,26.1,27.1,122.8,0
+2,1,visa,ct_mwusmu4h_7_c881,sucesso,,visa,1,1207.5,180.8,1398.7,27.1,23.3,102.9,0
+3,1,visa,ct_mwusmx95_8_fc85,sucesso,,visa,1,1214.9,197.2,1422.8,27.6,23.3,93.9,0
+4,1,visa,ct_mwusn032_9_f944,sucesso,,visa,1,977.3,149,1135.4,23.9,22.4,75.1,0
+5,1,visa,ct_mwusn5kk_10_528a,sucesso,,visa,1,974.2,184.3,1167.8,25.7,23.1,74.9,0
+6,1,visa,ct_mwusn9c4_11_ee2d,sucesso,,visa,1,2592.6,194.2,2799.2,26.6,28.4,83,0
+7,1,visa,ct_mwusndi7_12_7bc0,sucesso,,visa,1,3306.3,246.1,3563.7,28.7,31.2,127.9,0
+8,1,visa,ct_mwusnj4y_13_151c,recuperado,,visa,2,3102.1,275.9,3387.7,34.7,31.4,154.5,0
+9,1,visa,ct_mwusnos3_14_0e25,recuperado,,visa,2,5446.4,215.4,5671.9,29.1,30.5,94.9,0
+10,1,visa,ct_mwusnvpj_15_7db0,sucesso,,visa,1,987.8,160.6,1157.5,27,24.9,73.8,0
